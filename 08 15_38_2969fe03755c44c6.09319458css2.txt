@@ -1,0 +1,35 @@
+.red {
+    color: red;
+}
+
+.bold-text {
+    font-weight: bold;
+}
+
+.list-item-green {
+    color: green;
+}
+
+.list-item-blue {
+    color: blue;
+}
+
+.list-item-red {
+    color: red;
+}
+
+.list-item-purple {
+    color: purple;
+}
+
+.xxlarge {
+    font-size: xx-large;
+}
+
+.xlarge {
+    font-size: x-large;
+}
+
+.large {
+    font-size: large;
+}
