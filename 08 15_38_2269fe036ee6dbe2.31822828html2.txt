@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Задание 2</title>
+    <link rel="stylesheet" href="css2.css">
+</head>
+<body>
+    <p class="red">Это красный текст</p>
+    <p class="red">Это тоже красный текст</p>
+    <p class="bold-text"><b>Это полужирный текст</b></p>
+    <p class="bold-text"><b>Это тоже полужирный текст</b></p>
+
+    <p>Все элементы следующего списка (включая подсписок) имеют разные цвета и ни один из них не чёрный:</p>
+    <ul>
+        <li class="list-item-green">Элемент списка</li>
+        <ul>
+            <li class="list-item-blue">Первый элемент подсписка</li>
+            <li class="list-item-red">Второй элемент подсписка</li>
+        </ul>
+        <li class="list-item-purple">Ещё один элемент списка</li>
+    </ul>
+
+     <p><span class="xxlarge">В</span> <span class="xxlarge">ЭТОМ</span> абзаце <span class="xlarge">ВСЕ</span> слова разного размера</p>
+</body>
+</html>
